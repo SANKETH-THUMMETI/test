@@ -25,6 +25,8 @@ setData(response);
         <Button onClick={generateData}>Generate New Data</Button>
       </div>
 <div>this is alos a div but a big</div>
+
+<div>ok another example</div>
       {/* Bottom */}
       <div className="bg-green-500 flex-1 flex items-start justify-center text-white text-xl overflow-auto p-4 w-full">
         {data? (
