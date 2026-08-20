@@ -13,3 +13,5 @@ app.get("/api/hello", (req: Request, res: Response) => {
 app.listen(PORT, () =>
   console.log(`Server running on http://localhost:${PORT}`),
 );
+//largest country in world
+//india is 7th largst country
